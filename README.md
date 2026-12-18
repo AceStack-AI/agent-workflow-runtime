@@ -12,6 +12,6 @@ Requires Node.js 22+ and Git. The CLI runs a fixed sample with `fixtures/desk.js
 
 Open a pinned challenge through [AceStack AI](https://acestack.ai/repository-interview). Preserve explicit approval and public tool response shape. Submit a trace and a test that proves the outcome after a replay.
 
-## Challenge · Resume safely after a tool effect
+## Challenge · Validate the exact tool result
 
-When execution stops after a publish effect but before the checkpoint, a retry can record a second announcement. Recover from the durable state represented by the fixture snapshots. Reuse the original receipt for the same approved command and prevent a changed command from reusing that receipt. Require current approval before scheduling a new effect. Use the trace to show what happened on restart.
+A transient tool failure or an unexpected payload should never be accepted as a successful step. Use the selected tool's result contract, check the response belongs to the same session and tool, and distinguish temporary provider failures from malformed results. Keep valid generic tool replies and explicit approval for side effects. Add tests that identify which result belongs to a retry and which should stop the workflow.
