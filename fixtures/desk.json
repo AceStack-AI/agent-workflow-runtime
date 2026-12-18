@@ -1,0 +1,25 @@
+{
+  "drafts": [
+    {
+      "id": "draft-1",
+      "session": "desk-a",
+      "text": "The service desk moves to Annex B.",
+      "revision": 3
+    },
+    {
+      "id": "draft-2",
+      "session": "desk-b",
+      "text": "Building access begins at nine.",
+      "revision": 1
+    }
+  ],
+  "job": {
+    "id": "command-1",
+    "session": "desk-a",
+    "tool": "publish_draft",
+    "args": {
+      "draftId": "draft-1",
+      "revision": 3
+    }
+  }
+}
